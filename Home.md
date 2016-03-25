@@ -10,6 +10,10 @@
 
     2. Another item
 
+`// This is a comment
+function foo() {
+}`
+
 **bold**
 __italic__
 _italics_
