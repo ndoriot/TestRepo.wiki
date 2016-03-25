@@ -10,6 +10,9 @@
 
     2. Another item
 
+**bold**
+__italic__
+
     > This is a quote.
 
 
