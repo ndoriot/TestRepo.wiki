@@ -12,6 +12,8 @@
 
 **bold**
 __italic__
+_italics_
+*italics*
 
     > This is a quote.
 
